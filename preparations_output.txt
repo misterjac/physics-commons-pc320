@@ -1,0 +1,7 @@
+orthogonal sharp           analytic 0.414213562  extremal preparation LP 0.414213562
+same sharp pointer         analytic 0.000000000  extremal preparation LP 0.000000000
+opposite sharp labels      analytic 0.000000000  extremal preparation LP 0.000000000
+angle 30 degrees           analytic 0.224744871  extremal preparation LP 0.224744871
+orthogonal sharpness .7    analytic 0.000000000  extremal preparation LP 0.000000000
+unequal partial sharpness  analytic 0.263724654  extremal preparation LP 0.263724654
+All four-outcome marginals and 900 pairs of equivalent preparations checked.

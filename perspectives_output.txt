@@ -1,0 +1,7 @@
+2 axes at eta=2/3: attainable distance 0.000000000, table score bound 0.707106781, observed 0.666666667
+3 axes at eta=2/3: attainable distance 0.044658199, table score bound 0.577350269, observed 0.666666667
+2 meters, eta=0.8: worst-input disagreement 0.360000, mixed-input disagreement 0.200000
+3 meters, eta=0.8: worst-input disagreement 0.405000, mixed-input disagreement 0.300000
+4 meters, eta=0.8: worst-input disagreement 0.480000, mixed-input disagreement 0.400000
+8 meters, eta=0.8: worst-input disagreement 0.822857, mixed-input disagreement 0.800000
+All 24 cases have positive outcome matrices and every calibrated marginal.

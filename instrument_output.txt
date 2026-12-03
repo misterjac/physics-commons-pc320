@@ -1,0 +1,7 @@
+perfect qubit             hull 0.50000000  full Choi optimization 0.4999997
+binary, 1 percent error   hull 0.40050126  full Choi optimization 0.4005013
+same output law           hull 0.00000000  full Choi optimization 0.0000000
+asymmetric qutrit         hull 0.55555556  full Choi optimization 0.5555549
+asymmetric positive       hull 0.15558040  full Choi optimization 0.1555804
+Exact qutrit minimum hull norm squared = 4/9, channel disturbance = 5/9.
+Five unrestricted Choi optimizations and interference witnesses passed.

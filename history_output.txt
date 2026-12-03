@@ -1,0 +1,10 @@
+copy rotation 0.0000, wrong historical bit 0.000000000, bound 0.000000000, sharp mean branch correction 0.326456937
+copy rotation 0.0010, wrong historical bit 0.000662164, bound 0.001002000, sharp mean branch correction 0.326456937
+copy rotation 0.0100, wrong historical bit 0.006709653, bound 0.010199957, sharp mean branch correction 0.326456937
+copy rotation 0.0500, wrong historical bit 0.035306878, bound 0.054993750, sharp mean branch correction 0.326456937
+friend reversal, tag overlap 0.00: P(+)=0.500000, dephased 0.500000, minimum change 0.000000
+friend reversal, tag overlap 0.37: P(+)=0.685000, dephased 0.500000, minimum change 0.185000
+friend reversal, tag overlap 1.00: P(+)=1.000000, dephased 0.500000, minimum change 0.500000
+four-state exact min-cost flow: unrestricted 1/4, supported 1/2; unrestricted forbidden-edge mass 0.250000
+three-cut identity: stored bookkeeping bit agreement 1.000000, erroneous singleton agreement 0.500000
+All checks passed.
